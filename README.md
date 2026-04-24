@@ -8,6 +8,18 @@ A powerful visual HR automation workflow platform built with React Flow, featuri
 ![Tests](https://img.shields.io/badge/tests-passing-brightgreen)
 ![Security](https://img.shields.io/badge/security-9.3%2F10-success)
 
+## Table of Contents
+
+- [✨ Key Features](#-key-features)
+- [🚀 Quick Start](#-quick-start)
+- [📖 Usage Guide](#-usage-guide)
+- [🏗️ Architecture](#️-architecture)
+- [🧪 Testing](#-testing)
+- [📚 Documentation](#-documentation)
+- [🎨 UI/UX Features](#-uiux-features)
+- [🚀 Future Works (Improvements / Add-ons)](#-future-works-improvements--add-ons)
+- [🙏 Acknowledgments](#-acknowledgments)
+
 ## ✨ Key Features
 
 ### 🎨 Visual Workflow Builder
