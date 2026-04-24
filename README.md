@@ -2,6 +2,8 @@
 
 A powerful visual HR automation workflow platform built with React Flow, featuring smart auto-layout, undo/redo, reporting dashboards, and robust security controls. Design complex approval flows, task assignments, and automated actions with an intuitive drag-and-drop interface.
 
+**🚀 Live Demo:** [https://hireflow-studio.vercel.app](https://hireflow-studio.vercel.app)
+
 ![Version](https://img.shields.io/badge/version-1.0.0-blue)
 ![React](https://img.shields.io/badge/React-19.2.0-61dafb)
 ![TypeScript](https://img.shields.io/badge/TypeScript-5.9.3-3178c6)
