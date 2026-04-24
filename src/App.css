@@ -8,6 +8,6 @@
   width: 100vw;
   height: 100vh;
   overflow: hidden;
-  background: linear-gradient(to bottom right, #f8fafc, #e0e7ff);
+  background: var(--bg-app-gradient);
+  color: var(--text-primary);
 }
-

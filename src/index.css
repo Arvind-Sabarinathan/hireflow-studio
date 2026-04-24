@@ -1,3 +1,98 @@
+:root {
+  /* Color Palette - Dark Mode (Default) */
+  --bg-app: #0f172a;
+  --bg-app-gradient: linear-gradient(135deg, #0f172a 0%, #1e293b 50%, #111827 100%);
+  --bg-surface: #1e293b;
+  --bg-surface-hover: #334155;
+  --bg-surface-active: #475569;
+  --bg-panel: rgba(30, 41, 59, 0.95);
+  --bg-input: #0f172a;
+  
+  --border-subtle: rgba(255, 255, 255, 0.1);
+  --border-default: #334155;
+  --border-focus: #3b82f6;
+
+  --text-primary: #f8fafc;
+  --text-secondary: #94a3b8;
+  --text-muted: #64748b;
+
+  --primary-color: #3b82f6;
+  --primary-hover: #2563eb;
+  --primary-bg: rgba(59, 130, 246, 0.1);
+  
+  --danger-color: #ef4444;
+  --danger-bg: rgba(239, 68, 68, 0.15);
+  --danger-border: rgba(239, 68, 68, 0.3);
+  --danger-hover-bg: rgba(239, 68, 68, 0.25);
+
+  --success-color: #10b981;
+  --success-bg: rgba(16, 185, 129, 0.15);
+  --success-border: rgba(16, 185, 129, 0.3);
+
+  --warning-color: #f59e0b;
+  --warning-bg: rgba(245, 158, 11, 0.15);
+  --warning-border: rgba(245, 158, 11, 0.3);
+
+  --shadow-sm: 0 1px 2px 0 rgba(0, 0, 0, 0.3);
+  --shadow-md: 0 4px 6px -1px rgba(0, 0, 0, 0.3), 0 2px 4px -1px rgba(0, 0, 0, 0.2);
+  --shadow-lg: 0 10px 15px -3px rgba(0, 0, 0, 0.4), 0 4px 6px -2px rgba(0, 0, 0, 0.2);
+  --shadow-glow: 0 0 12px rgba(59, 130, 246, 0.3);
+
+  /* Flow Canvas */
+  --edge-default: #64748b;
+  --edge-selected: #60a5fa;
+  --minimap-bg: #1e293b;
+  --minimap-mask: rgba(15, 23, 42, 0.7);
+  --minimap-node: #334155;
+}
+
+[data-theme="light"] {
+  --bg-app: #f8fafc;
+  --bg-app-gradient: linear-gradient(135deg, #f0f9ff 0%, #e0e7ff 50%, #ede9fe 100%);
+  --bg-surface: #ffffff;
+  --bg-surface-hover: #f1f5f9;
+  --bg-surface-active: #e2e8f0;
+  --bg-panel: rgba(255, 255, 255, 0.95);
+  --bg-input: #ffffff;
+  
+  --border-subtle: rgba(0, 0, 0, 0.05);
+  --border-default: #e5e7eb;
+  --border-focus: #3b82f6;
+
+  --text-primary: #0f172a;
+  --text-secondary: #475569;
+  --text-muted: #94a3b8;
+
+  --primary-color: #2563eb;
+  --primary-hover: #1d4ed8;
+  --primary-bg: rgba(37, 99, 235, 0.1);
+  
+  --danger-color: #dc2626;
+  --danger-bg: rgba(220, 38, 38, 0.1);
+  --danger-border: rgba(220, 38, 38, 0.2);
+  --danger-hover-bg: rgba(220, 38, 38, 0.15);
+
+  --success-color: #059669;
+  --success-bg: rgba(5, 150, 105, 0.1);
+  --success-border: rgba(5, 150, 105, 0.2);
+
+  --warning-color: #d97706;
+  --warning-bg: rgba(217, 119, 6, 0.1);
+  --warning-border: rgba(217, 119, 6, 0.2);
+
+  --shadow-sm: 0 1px 2px 0 rgba(0, 0, 0, 0.05);
+  --shadow-md: 0 4px 6px -1px rgba(0, 0, 0, 0.1), 0 2px 4px -1px rgba(0, 0, 0, 0.06);
+  --shadow-lg: 0 10px 15px -3px rgba(0, 0, 0, 0.1), 0 4px 6px -2px rgba(0, 0, 0, 0.05);
+  --shadow-glow: 0 0 12px rgba(37, 99, 235, 0.2);
+
+  /* Flow Canvas */
+  --edge-default: #94a3b8;
+  --edge-selected: #3b82f6;
+  --minimap-bg: #ffffff;
+  --minimap-mask: rgba(240, 240, 240, 0.6);
+  --minimap-node: #e2e8f0;
+}
+
 * {
   margin: 0;
   padding: 0;
@@ -11,8 +106,9 @@ body {
   -webkit-font-smoothing: antialiased;
   -moz-osx-font-smoothing: grayscale;
   overflow: hidden;
-  background: linear-gradient(135deg, #f0f9ff 0%, #e0e7ff 50%, #ede9fe 100%);
+  background: var(--bg-app-gradient);
   background-attachment: fixed;
+  color: var(--text-primary);
 }
 
 code {
@@ -27,16 +123,16 @@ code {
 }
 
 ::-webkit-scrollbar-track {
-  background: #f1f5f9;
+  background: var(--bg-app);
   border-radius: 4px;
 }
 
 ::-webkit-scrollbar-thumb {
-  background: #cbd5e1;
+  background: var(--border-default);
   border-radius: 4px;
   transition: background 0.2s;
 }
 
 ::-webkit-scrollbar-thumb:hover {
-  background: #94a3b8;
+  background: var(--text-muted);
 }

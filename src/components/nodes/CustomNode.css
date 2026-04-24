@@ -2,14 +2,15 @@
 .custom-node {
   min-width: 250px;
   max-width: 300px;
-  background: white;
+  background: var(--bg-surface);
+  border: 1px solid var(--border-default);
   border-radius: 8px;
-  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+  box-shadow: var(--shadow-sm);
   overflow: hidden;
 }
 
 .custom-node.selected {
-  box-shadow: 0 0 0 2px #3b82f6, 0 4px 12px rgba(0, 0, 0, 0.15);
+  box-shadow: 0 0 0 2px var(--edge-selected), var(--shadow-md);
 }
 
 /* Node header */
@@ -38,19 +39,19 @@
 /* Node content */
 .custom-node-content {
   padding: 12px 16px;
-  background: white;
+  background: var(--bg-surface);
 }
 
 .custom-node-title {
   font-weight: 600;
   font-size: 14px;
-  color: #1f2937;
+  color: var(--text-primary);
   margin-bottom: 8px;
 }
 
 .node-detail {
   font-size: 13px;
-  color: #6b7280;
+  color: var(--text-secondary);
   margin-bottom: 8px;
 }
 
@@ -63,37 +64,39 @@
 
 .metric-badge {
   padding: 4px 8px;
-  background: #f3f4f6;
+  background: var(--bg-surface-hover);
   border-radius: 4px;
   font-size: 11px;
   font-weight: 500;
-  color: #6b7280;
+  color: var(--text-secondary);
 }
 
 .metric-badge.success {
-  background: #d1fae5;
-  color: #065f46;
+  background: var(--success-bg);
+  color: var(--success-color);
 }
 
 /* Connection handles - Large and visible */
 .react-flow__handle {
   width: 16px;
   height: 16px;
-  border: 3px solid white;
-  box-shadow: 0 2px 6px rgba(0, 0, 0, 0.15);
+  border: 3px solid var(--bg-surface);
+  box-shadow: var(--shadow-sm);
+  background: var(--text-muted);
 }
 
 .react-flow__handle:hover {
-  filter: brightness(0.9);
+  filter: brightness(1.2);
 }
 
 .custom-handle {
   width: 16px;
   height: 16px;
-  border: 3px solid white;
-  box-shadow: 0 2px 6px rgba(0, 0, 0, 0.15);
+  border: 3px solid var(--bg-surface);
+  box-shadow: var(--shadow-sm);
+  background: var(--text-muted);
 }
 
 .custom-handle:hover {
-  filter: brightness(0.9);
+  filter: brightness(1.2);
 }
